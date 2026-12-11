@@ -230,6 +230,40 @@ button:focus-visible, [role="radio"]:focus-visible, input:focus-visible {
     .eco-prob-fill-primary { animation: none; }
     div.stButton > button[kind="primary"] { transition: none; }
 }
+
+
+/* PERBAIKAN KONTRAS TULISAN */
+h1, h2, h3, h4, h5, h6 {
+    color: #173b32 !important;
+}
+
+p, label, span, li {
+    color: #263b35;
+}
+
+/* Tulisan pada komponen Markdown */
+.stMarkdown p,
+.stMarkdown h1,
+.stMarkdown h2,
+.stMarkdown h3 {
+    color: #263b35 !important;
+}
+
+/* Petunjuk upload gambar */
+.stFileUploader,
+.stFileUploader label,
+.stFileUploader small,
+.stFileUploader section,
+.stFileUploader [data-testid="stFileUploaderDropzoneInstructions"] {
+    color: #263b35 !important;
+}
+
+/* Teks keterangan dan caption */
+.stCaption,
+small {
+    color: #52665f !important;
+}
+
 </style>
 """
 
