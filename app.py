@@ -603,7 +603,7 @@ def render_sidebar() -> tuple[str, str]:
             <div class="eco-brand">
                 <div class="eco-brand-icon">♻️</div>
                 <div>
-                    <div class="eco-brand-title">EcoVision AI</div>
+                    <div class="eco-brand-title">RanVision AI</div>
                     <div class="eco-brand-sub">Klasifikasi Sampah</div>
                 </div>
             </div>
