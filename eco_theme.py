@@ -100,7 +100,7 @@ section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checke
     border-radius: 50%; border: 28px solid rgba(110,231,183,.12);
 }
 .eco-header-top {
-    position: relative; z-index: 1;
+    position: relative; z-index: 1; color: #FFFFFF;
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
 }
 .eco-title { font-family: 'Alata', sans-serif; font-size: 34px; line-height: 1.15; margin: 0; color: #FFFFFF !important; }
